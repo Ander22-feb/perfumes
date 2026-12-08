@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
     <title>Catálogo de Perfumes | Edición Realeza</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +27,7 @@
             --page-max-width: 1440px;
         }
 
-- { box-sizing: border-box; margin: 0; padding: 0; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
 
         body {
             font-family: var(--font-sf-pro);
@@ -38,7 +39,7 @@
         }
 
         /* =========================================================
-1. BLOQUE HERO (Cabecera Esmeralda Profunda)
+           1. BLOQUE HERO (Cabecera Esmeralda Profunda)
            ========================================================= */
         header {
             background: linear-gradient(135deg, #061a13 0%, #09261c 100%);
@@ -89,14 +90,13 @@
             mix-blend-mode: normal; 
             filter: drop-shadow(0 25px 40px rgba(0,0,0,0.6));
             image-rendering: -webkit-optimize-contrast;
-            image-rendering: crisp-edges;
             transition: transform 0.1s linear;
         }
 
         .hero-bottom-row {
             position: absolute;
             bottom: 40px;
-            left: 0;
+            left: 50%;
             width: 100%;
             padding: 0 5%;
             display: flex;
@@ -104,7 +104,6 @@
             align-items: flex-end;
             max-width: var(--page-max-width);
             margin: 0 auto;
-            left: 50%;
             transform: translateX(-50%);
             opacity: 0;
             animation: fadeUp 1s cubic-bezier(0.25, 1, 0.5, 1) 0.6s forwards;
@@ -163,7 +162,7 @@
         }
 
         /* =========================================================
-2. NAVEGACIÓN Y FILTROS STICKY
+           2. NAVEGACIÓN Y FILTROS STICKY
            ========================================================= */
         .filter-container {
             display: flex;
@@ -206,7 +205,7 @@
         }
 
         /* =========================================================
-3. GRID Y TARJETAS DE PRODUCTO
+           3. GRID Y TARJETAS DE PRODUCTO
            ========================================================= */
         .grid {
             display: grid;
@@ -251,6 +250,35 @@
         .card:hover img {
             transform: scale(1.08) rotateY(-8deg) rotateX(4deg);
             filter: drop-shadow(-10px 20px 25px rgba(0,0,0,0.6));
+        }
+
+        .img-fallback-box {
+            width: 100%;
+            height: 300px;
+            margin-bottom: 24px;
+            border-radius: 20px;
+            background: radial-gradient(circle at center, rgba(197, 160, 89, 0.16) 0%, rgba(6, 26, 19, 0.65) 100%);
+            border: 1px dashed rgba(197, 160, 89, 0.45);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            gap: 10px;
+            color: var(--color-gold-light);
+        }
+
+        .img-fallback-box span {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .img-fallback-box small {
+            font-size: 11px;
+            color: var(--color-text-muted);
         }
 
         .card-content { display: flex; flex-direction: column; flex-grow: 1; text-align: left; }
@@ -337,7 +365,7 @@
         }
 
         /* =========================================================
-4. VENTANA FLOTANTE DE RESEÑA (CATBOX .MP4 EN LA MISMA PÁGINA)
+           4. VENTANA FLOTANTE DE RESEÑA (CATBOX .MP4 EN LA MISMA PÁGINA)
            ========================================================= */
         .review-modal {
             position: fixed;
@@ -457,7 +485,7 @@
         }
 
         /* =========================================================
-5. KEYFRAMES Y RESPONSIVE
+           5. KEYFRAMES Y RESPONSIVE
            ========================================================= */
         @keyframes galleryEntrance {
             from { opacity: 0; transform: translate(-50%, -30%) scale(0.9); }
@@ -513,14 +541,14 @@
         <div class="hero-marquee-viewport">
             <div class="hero-marquee-wrapper" id="marqueeWrapper">
                 <div class="hero-track" id="track1">
-                    <img src="https://i.postimg.cc/HxrvcWpN/asad-elixir.png" alt="Asad Elixir" class="hero-perfume" loading="eager">
-                    <img src="https://i.postimg.cc/nr7d2d90/9pm.png" alt="9Pm" class="hero-perfume" loading="eager">
-                    <img src="https://i.postimg.cc/KvPqgHyd/amber-oud.png" alt="Amber" class="hero-perfume" loading="eager">
-                    <img src="https://i.postimg.cc/Qdj6gJ8f/Bade-sublime.png" alt="Bade oud" class="hero-perfume" loading="eager">
-                    <img src="https://i.postimg.cc/7LWmkvgm/hawas-ice.png" alt="Hawas ice" class="hero-perfume" loading="eager">
-                    <img src="https://i.postimg.cc/XNFxTzX2/hawas-kobra.png" alt="Hawas kobra" class="hero-perfume" loading="eager">
-                    <img src="https://i.postimg.cc/T329520J/khamrha-latafa.png" alt="Khamrah Lattafa" class="hero-perfume" loading="eager">
-                    <img src="https://i.postimg.cc/GmMjF0S9/rome.png" alt="Rome" class="hero-perfume" loading="eager">
+                    <img src="https://i.postimg.cc/HxrvcWpN/asad-elixir.png" alt="Asad Elixir" class="hero-perfume" loading="eager" referrerpolicy="no-referrer">
+                    <img src="https://i.postimg.cc/nr7d2d90/9pm.png" alt="9Pm" class="hero-perfume" loading="eager" referrerpolicy="no-referrer">
+                    <img src="https://i.postimg.cc/KvPqgHyd/amber-oud.png" alt="Amber" class="hero-perfume" loading="eager" referrerpolicy="no-referrer">
+                    <img src="https://i.postimg.cc/Qdj6gJ8f/Bade-sublime.png" alt="Bade oud" class="hero-perfume" loading="eager" referrerpolicy="no-referrer">
+                    <img src="https://i.postimg.cc/7LWmkvgm/hawas-ice.png" alt="Hawas ice" class="hero-perfume" loading="eager" referrerpolicy="no-referrer">
+                    <img src="https://i.postimg.cc/XNFxTzX2/hawas-kobra.png" alt="Hawas kobra" class="hero-perfume" loading="eager" referrerpolicy="no-referrer">
+                    <img src="https://i.postimg.cc/T329520J/khamrha-latafa.png" alt="Khamrah Lattafa" class="hero-perfume" loading="eager" referrerpolicy="no-referrer">
+                    <img src="https://i.postimg.cc/GmMjF0S9/rome.png" alt="Rome" class="hero-perfume" loading="eager" referrerpolicy="no-referrer">
                 </div>
             </div>
         </div>
@@ -547,7 +575,7 @@
     <!-- CATÁLOGO COMPLETO (PEGA TU LINK DE VIDEO EN data-review="https://...mp4") -->
     <main class="grid" id="catalogo">
       <article class="card" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/V6C4DBs6/erba-pura.jpg" alt="Erba Pura Xerjoff" loading="lazy">
+            <img src="https://i.postimg.cc/V6C4DBs6/erba-pura.jpg" alt="Erba Pura Xerjoff" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Cítrico · Afrutado · Dulce</p>
                 <h3>Erba Pura Xerjoff</h3>
@@ -563,7 +591,7 @@
         <!-- 1. LÍNEA KHAMRAH (PRIMERO EN EL CATÁLOGO)       -->
         <!-- ============================================== -->
         <article class="card" data-category="men" data-review="https://files.catbox.moe/i54jgx.mp4">
-            <img src="https://i.postimg.cc/HWSQn7cW/Lattafa-Khamrah.jpg" alt="Lattafa Khamrah" loading="lazy">
+            <img src="https://i.postimg.cc/HWSQn7cW/Lattafa-Khamrah.jpg" alt="Lattafa Khamrah" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Dulce · Especiado · Licoroso</p>
                 <h3>Lattafa Khamrah</h3>
@@ -576,7 +604,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="https://files.catbox.moe/bdo4x2.mp4">
-            <img src="https://i.postimg.cc/1zPHw19H/Khamrah-Qahwa.jpg" alt="Khamrah Qahwa" loading="lazy">
+            <img src="https://i.postimg.cc/1zPHw19H/Khamrah-Qahwa.jpg" alt="Khamrah Qahwa" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Café · Dulce · Especiado</p>
                 <h3>Khamrah Qahwa</h3>
@@ -594,7 +622,7 @@
 
         <!-- LATTAFA -->
         <article class="card" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/vZcRrLnj/confesion.jpg" alt="His Confession Lattafa" loading="lazy">
+            <img src="https://i.postimg.cc/vZcRrLnj/confesion.jpg" alt="His Confession Lattafa" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Ámbar · Avainillado · Cálido Especiado</p>
                 <h3>His Confession Lattafa</h3>
@@ -607,7 +635,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/J0LmKD8h/pisa.jpg" alt="Pisa Lattafa" loading="lazy">
+            <img src="https://i.postimg.cc/J0LmKD8h/pisa.jpg" alt="Pisa Lattafa" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Cítrico · Amaderado · Ámbar</p>
                 <h3>Pisa Lattafa</h3>
@@ -620,14 +648,14 @@
         </article>
 
         <article class="card" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/pTcthZMg/sceptre-copia-jpg-2K-20261011230330.jpg" alt="Sceptre Malachite" loading="lazy">
+            <img src="https://i.postimg.cc/pTcthZMg/sceptre-copia-jpg-2K-20261011230330.jpg" alt="Sceptre Malachite" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Maracumango · Amaderado · Aromático</p>
                 <h3>Sceptre Malachite</h3>
                 <p class="desc">Un aura misteriosa y sofisticada inspirada en la realeza.</p>
                 <div class="action-stack">
                     <span class="price">S/ 135</span>
-                    <a href="https://wa.me/51991256761?text=Hola,%20me%20interesa%20el%20perfume%20Sceptre%20Malachite%20de%20S/%20135" target="_blank" class="btn">Pedir por WhatsApp</a>
+                    <a href="https://wa.me/51991256761?text=Hola,%20me%20interesa%20el%20perfume%20Sceptre%20Malachite%20de%20S/%20135" target="_blank" class="btn">Comprar</a>
                 </div>
             </div>
         </article>
@@ -635,20 +663,20 @@
 
         <!-- AROMATIX X FRENCH AVENUE & FRENCH AVENUE -->
         <article class="card" data-category="men" data-review="https://files.catbox.moe/34fld2.mp4">
-            <img src="https://i.postimg.cc/k5gFFKVv/aromatix.jpg" alt="Magnetiq Aromatix X French Avenue" loading="lazy">
+            <img src="https://i.postimg.cc/k5gFFKVv/aromatix.jpg" alt="Magnetiq Aromatix X French Avenue" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Floral Blanco · Cítrico · Atalcado</p>
                 <h3>Magnetiq Aromatix X French Avenue</h3>
                 <p class="desc">Frescura cítrica y aromática con un corazón elegante de flores blancas, iris y lavanda sobre un fondo amaderado y almizclado.</p>
                 <div class="action-stack">
                     <span class="price">S/ 175</span>
-                    <a href="https://wa.me/51991256761?text=Hola,%20me%20interesa%20el%20perfume%20Magnetiq%20Aromatix%20X%20French%20Avenue%20de%20S/%20179" target="_blank" class="btn">Comprar</a>
+                    <a href="https://wa.me/51991256761?text=Hola,%20me%20interesa%20el%20perfume%20Magnetiq%20Aromatix%20X%20French%20Avenue%20de%20S/%20175" target="_blank" class="btn">Comprar</a>
                 </div>
             </div>
         </article>
 
         <article class="card" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/BvwvZ2Gm/forbidden-fruit.jpg" alt="Forbidden Fruit Aromatix X French Avenue" loading="lazy">
+            <img src="https://i.postimg.cc/BvwvZ2Gm/forbidden-fruit.jpg" alt="Forbidden Fruit Aromatix X French Avenue" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Cítrico · Afrutado · Ámbar</p>
                 <h3>Forbidden Fruit Aromatix X French Avenue</h3>
@@ -661,7 +689,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/8z453qXs/safari.jpg" alt="Safari Breeze French Avenue" loading="lazy">
+            <img src="https://i.postimg.cc/8z453qXs/safari.jpg" alt="Safari Breeze French Avenue" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Cítrico · Verde · Afrutado</p>
                 <h3>Safari Breeze French Avenue</h3>
@@ -674,7 +702,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/3xYNtKBf/vulcan.jpg" alt="Vulcan Feu French Avenue" loading="lazy">
+            <img src="https://i.postimg.cc/3xYNtKBf/vulcan.jpg" alt="Vulcan Feu French Avenue" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Tropical · Afrutado · Dulce</p>
                 <h3>Vulcan Feu French Avenue</h3>
@@ -687,7 +715,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="https://pomf2.lain.la/f/bxcu3rfc.mp4">
-            <img src="https://i.postimg.cc/J42c6BRV/liquid-brun.jpg" alt="Liquid Brun" loading="lazy">
+            <img src="https://i.postimg.cc/J42c6BRV/liquid-brun.jpg" alt="Liquid Brun" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Vainilla · Ámbar · Amaderado</p>
                 <h3>Liquid Brun</h3>
@@ -701,7 +729,7 @@
 
         <!-- ARMAF / DUMONT / AL HARAMAIN / LATTAFA / NAUTICA / XERJOFF -->
         <article class="card" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/0QQcDRFr/arabian-sky.jpg" alt="Arabian Sky Armaf" loading="lazy">
+            <img src="https://i.postimg.cc/0QQcDRFr/arabian-sky.jpg" alt="Arabian Sky Armaf" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Cítrico · Fresco Especiado · Aromático</p>
                 <h3>Arabian Sky Armaf</h3>
@@ -714,7 +742,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="https://files.catbox.moe/lex92n.mp4">
-            <img src="https://i.postimg.cc/W3mJt9M1/nitro-red.jpg" alt="Nitro Red Dumont" loading="lazy">
+            <img src="https://i.postimg.cc/W3mJt9M1/nitro-red.jpg" alt="Nitro Red Dumont" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Amaderado · Ozónico · Afrutado</p>
                 <h3>Nitro Red Dumont</h3>
@@ -727,11 +755,11 @@
         </article>
 
         <article class="card" data-category="men" data-review="https://files.catbox.moe/3ebalx.mp4">
-            <img src="https://i.postimg.cc/QtgWV6cw/dunescape.jpg" alt="Dunescape Armaf" loading="lazy">
+            <img src="https://i.postimg.cc/QtgWV6cw/dunescape.jpg" alt="Dunescape Armaf" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Cítrico · Fresco Especiado · Aromático</p>
                 <h3>Dunescape Armaf</h3>
-                <p class="desc">Elegancia  refrescante inspirada en las dunas doradas, con notas cítricas, especiadas y amaderadas.</p>
+                <p class="desc">Elegancia refrescante inspirada en las dunas doradas, con notas cítricas, especiadas y amaderadas.</p>
                 <div class="action-stack">
                     <span class="price">S/ 160</span>
                     <a href="https://wa.me/51991256761?text=Hola,%20me%20interesa%20el%20perfume%20Dunescape%20Armaf%20de%20S/%20160" target="_blank" class="btn">Comprar</a>
@@ -740,7 +768,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="https://files.catbox.moe/o53j8v.mp4">
-            <img src="https://i.postimg.cc/K8GkDph9/Perfume-bottle-and-packaging-box-2K-20261011200924.jpg" alt="Haramain Amber Oud Gold Edition" loading="lazy">
+            <img src="https://i.postimg.cc/K8GkDph9/Perfume-bottle-and-packaging-box-2K-20261011200924.jpg" alt="Haramain Amber Oud Gold Edition" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Dulce · Afrutado · Ozónico</p>
                 <h3>Amber Oud Gold Edition</h3>
@@ -753,7 +781,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/T3JzcxNM/the-king-jpeg-6e64387f-2K.jpg" alt="The Kingdom For Men Lattafa" loading="lazy">
+            <img src="https://i.postimg.cc/T3JzcxNM/the-king-jpeg-6e64387f-2K.jpg" alt="The Kingdom For Men Lattafa" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Avainillado · Aromático · Dulce</p>
                 <h3>The Kingdom For Men Lattafa</h3>
@@ -766,7 +794,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="https://pomf2.lain.la/f/d0c6o545.mp4">
-            <img src="https://i.postimg.cc/J47HVsYw/qaed.jpg" alt="Qaed Al Fursan Lattafa" loading="lazy">
+            <img src="https://i.postimg.cc/J47HVsYw/qaed.jpg" alt="Qaed Al Fursan Lattafa" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Afrutado · Piña · Dulce</p>
                 <h3>Qaed Al Fursan</h3>
@@ -779,7 +807,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="https://files.catbox.moe/zzqinb.mp4">
-            <img src="https://i.postimg.cc/1zMv85C8/opulent.jpg" alt="Opulent Dubai Lattafa" loading="lazy">
+            <img src="https://i.postimg.cc/1zMv85C8/opulent.jpg" alt="Opulent Dubai Lattafa" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Cítrico · Tropical · Afrutado</p>
                 <h3>Opulent Dubai Lattafa</h3>
@@ -792,7 +820,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/CLCmXm3p/Fotografia-publicitaria-de-lujo-para-2K-20261015145154.jpg" alt="Nautica Voyage" loading="lazy">
+            <img src="https://i.postimg.cc/CLCmXm3p/Fotografia-publicitaria-de-lujo-para-2K-20261015145154.jpg" alt="Nautica Voyage" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Verde · Afrutados · Fresco</p>
                 <h3>Nautica Voyage</h3>
@@ -810,7 +838,7 @@
 
         <!-- LÍNEA 9PM / 9AM (AFNAN) -->
         <article class="card" data-category="men" data-review="https://files.catbox.moe/18pe8u.mp4">
-            <img src="https://i.postimg.cc/X7DKZYRY/9pm-diva.jpg" alt="9am Dive Afnan" loading="lazy">
+            <img src="https://i.postimg.cc/X7DKZYRY/9pm-diva.jpg" alt="9am Dive Afnan" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Afrutado · Fresco · Amaderado</p>
                 <h3>9am Dive Afnan</h3>
@@ -823,7 +851,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="https://pomf2.lain.la/f/z5wkefuj.mp4">
-            <img src="https://i.postimg.cc/wMt37MZ2/9pm-normal.jpg" alt="Afnan 9 PM" loading="lazy">
+            <img src="https://i.postimg.cc/wMt37MZ2/9pm-normal.jpg" alt="Afnan 9 PM" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Dulce · Avainillado · Especiado</p>
                 <h3>Afnan 9 PM</h3>
@@ -836,7 +864,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="https://pomf2.lain.la/f/pblmxz0i.mp4">
-            <img src="https://i.postimg.cc/5jc3hH0C/9pm-elixir-jpeg-af3cef95-2K.jpg" alt="9PM Elixir Afnan" loading="lazy">
+            <img src="https://i.postimg.cc/5jc3hH0C/9pm-elixir-jpeg-af3cef95-2K.jpg" alt="9PM Elixir Afnan" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Cálido Especiado · Avainillado · Aromático</p>
                 <h3>9PM Elixir Afnan</h3>
@@ -849,7 +877,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="https://pomf2.lain.la/f/xqcm7q4l.mp4">
-            <img src="https://i.postimg.cc/C5dSm24Y/9-pm-rojo-jpg-2K-20261011215433.jpg" alt="9 PM Rebel" loading="lazy">
+            <img src="https://i.postimg.cc/C5dSm24Y/9-pm-rojo-jpg-2K-20261011215433.jpg" alt="9 PM Rebel" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Afrutado · Amaderado · Dulce</p>
                 <h3>9 PM Rebel</h3>
@@ -863,7 +891,7 @@
 
         <!-- LÍNEA HAWAS (RASASI) -->
         <article class="card" data-category="men" data-review="https://files.catbox.moe/ljd8b7.mp4">
-            <img src="https://i.postimg.cc/0ynFSP2C/hawas-form-him.jpg" alt="Hawas for Him Rasasi" loading="lazy">
+            <img src="https://i.postimg.cc/0ynFSP2C/hawas-form-him.jpg" alt="Hawas for Him Rasasi" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Afrutado · Cítrico · Acuático</p>
                 <h3>Hawas for Him Rasasi</h3>
@@ -876,7 +904,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="https://files.catbox.moe/zuzh2z.mp4">
-            <img src="https://i.postimg.cc/9FYHyC28/hawas-ice.jpg" alt="Hawas Ice" loading="lazy">
+            <img src="https://i.postimg.cc/9FYHyC28/hawas-ice.jpg" alt="Hawas Ice" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Acuático · Fresco · Afrutado</p>
                 <h3>Hawas Ice</h3>
@@ -889,7 +917,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/kMR24YDm/hawas-malibu.jpg" alt="Hawas Malibu Rasasi" loading="lazy">
+            <img src="https://i.postimg.cc/kMR24YDm/hawas-malibu.jpg" alt="Hawas Malibu Rasasi" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Dulce · Ámbar · Cítrico</p>
                 <h3>Hawas Malibu Rasasi</h3>
@@ -902,7 +930,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/pLQbYxth/hawas-kobra-copia-jpg-2K-20261011224514.jpg" alt="Hawas Kobra" loading="lazy">
+            <img src="https://i.postimg.cc/pLQbYxth/hawas-kobra-copia-jpg-2K-20261011224514.jpg" alt="Hawas Kobra" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Cítrico · Fresco · Especiado</p>
                 <h3>Hawas Kobra</h3>
@@ -915,7 +943,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="https://files.catbox.moe/zz2qcz.mp4">
-            <img src="https://i.postimg.cc/Vv02SPRs/hawas-tropical-copia-jpg-2K-20261011224302.jpg" alt="Hawas Tropical" loading="lazy">
+            <img src="https://i.postimg.cc/Vv02SPRs/hawas-tropical-copia-jpg-2K-20261011224302.jpg" alt="Hawas Tropical" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Tropical · Frutal · Fresco</p>
                 <h3>Hawas Tropical</h3>
@@ -929,7 +957,7 @@
 
         <!-- LÍNEA ODYSSEY (ARMAF) -->
         <article class="card" data-category="men" data-review="https://files.catbox.moe/sh2mjl.mp4">
-            <img src="https://i.postimg.cc/JzXJp6TN/odyssey-sky.jpg" alt="Odyssey Mandarin Sky" loading="lazy">
+            <img src="https://i.postimg.cc/JzXJp6TN/odyssey-sky.jpg" alt="Odyssey Mandarin Sky" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Cítrico · Dulce · Ambarado</p>
                 <h3>Odyssey Mandarin Sky</h3>
@@ -942,7 +970,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="https://files.catbox.moe/22g69u.mp4">
-            <img src="https://i.postimg.cc/J01HXbqn/odyssey-white.jpg" alt="Odyssey Homme White Edition" loading="lazy">
+            <img src="https://i.postimg.cc/J01HXbqn/odyssey-white.jpg" alt="Odyssey Homme White Edition" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Amaderado · Aromático · Avainillado</p>
                 <h3>Odyssey Homme White Edition</h3>
@@ -955,7 +983,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/25pdmRqg/odyssey-aqua.jpg" alt="Odyssey Aqua" loading="lazy">
+            <img src="https://i.postimg.cc/25pdmRqg/odyssey-aqua.jpg" alt="Odyssey Aqua" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Acuático · Cítrico · Fresco</p>
                 <h3>Odyssey Aqua</h3>
@@ -969,7 +997,7 @@
 
         <!-- LÍNEA CLUB DE NUIT (ARMAF) -->
         <article class="card" data-category="men" data-review="https://files.catbox.moe/z0e96c.mp4">
-            <img src="https://i.postimg.cc/9QGJ31sj/Whats-App-Image-2026-10-15-at-2-26-58-2K-20261015145521.jpg" alt="Club de Nuit Intense Man" loading="lazy">
+            <img src="https://i.postimg.cc/9QGJ31sj/Whats-App-Image-2026-10-15-at-2-26-58-2K-20261015145521.jpg" alt="Club de Nuit Intense Man" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Cítrico · Ahumado · Cuero</p>
                 <h3>Club de Nuit Intense</h3>
@@ -982,7 +1010,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="https://files.catbox.moe/gdvv7u.mp4">
-            <img src="https://i.postimg.cc/0yvmHGhF/club-de-nuit.jpg" alt="Club de Nuit Iconic" loading="lazy">
+            <img src="https://i.postimg.cc/0yvmHGhF/club-de-nuit.jpg" alt="Club de Nuit Iconic" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Cítrico · Aromático · Amaderado</p>
                 <h3>Club de Nuit Iconic</h3>
@@ -996,7 +1024,7 @@
 
         <!-- LÍNEA ASAD (LATTAFA) -->
         <article class="card" data-category="men" data-review="https://files.catbox.moe/458hal.mp4">
-            <img src="https://i.postimg.cc/pV5mTcrs/asad.jpg" alt="Lattafa Asad" loading="lazy">
+            <img src="https://i.postimg.cc/pV5mTcrs/asad.jpg" alt="Lattafa Asad" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Especiado · Amaderado · Ámbar</p>
                 <h3>Lattafa Asad</h3>
@@ -1009,7 +1037,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="https://files.catbox.moe/iqma7r.mp4">
-            <img src="https://i.postimg.cc/52Wj2x3j/asad-marron.jpg" alt="Asad Bourbon" loading="lazy">
+            <img src="https://i.postimg.cc/52Wj2x3j/asad-marron.jpg" alt="Asad Bourbon" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Vainilla · Especiado · Amaderado</p>
                 <h3>Asad Bourbon</h3>
@@ -1022,7 +1050,7 @@
         </article>
 
         <article class="card" data-category="men" data-review="https://files.catbox.moe/85q4rp.mp4">
-            <img src="https://i.postimg.cc/vm81ZQx4/asad-elixir.jpg" alt="Asad Elixir" loading="lazy">
+            <img src="https://i.postimg.cc/vm81ZQx4/asad-elixir.jpg" alt="Asad Elixir" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Dulce · Amaderado · Especiado</p>
                 <h3>Asad Elixir</h3>
@@ -1041,7 +1069,7 @@
 
         <!-- PRESENTACIÓN ÚNICA (MUJERES) -->
         <article class="card" data-category="women" data-review="https://files.catbox.moe/hidj9k.mp4">
-            <img src="https://i.postimg.cc/Nj96Rwtm/qimmha.jpg" alt="Qimmah for Women Lattafa" loading="lazy">
+            <img src="https://i.postimg.cc/Nj96Rwtm/qimmha.jpg" alt="Qimmah for Women Lattafa" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Floral Blanco · Avainillado · Almendrado</p>
                 <h3>Qimmah for Women</h3>
@@ -1054,7 +1082,7 @@
         </article>
 
         <article class="card" data-category="women" data-review="https://files.catbox.moe/7o3ujp.mp4">
-            <img src="https://i.postimg.cc/x8fKkc6X/eclaire.jpg" alt="Eclaire Lattafa" loading="lazy">
+            <img src="https://i.postimg.cc/x8fKkc6X/eclaire.jpg" alt="Eclaire Lattafa" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Dulce · Avainillado · Caramelo</p>
                 <h3>Eclaire Lattafa</h3>
@@ -1067,7 +1095,7 @@
         </article>
 
         <article class="card" data-category="women" data-review="https://files.catbox.moe/19zb3p.mp4">
-            <img src="https://i.postimg.cc/25cZ6syc/yum-yum.jpg" alt="Armaf Yum Yum" loading="lazy">
+            <img src="https://i.postimg.cc/25cZ6syc/yum-yum.jpg" alt="Armaf Yum Yum" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Gourmand · Dulce · Afrutado</p>
                 <h3>Armaf Yum Yum</h3>
@@ -1080,7 +1108,7 @@
         </article>
 
         <article class="card" data-category="women" data-review="">
-            <img src="https://i.postimg.cc/zfpxyXtb/angam.jpg" alt="Angham Lattafa" loading="lazy">
+            <img src="https://i.postimg.cc/zfpxyXtb/angam.jpg" alt="Angham Lattafa" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Avainillado · Dulce · Lavanda</p>
                 <h3>Angham Lattafa</h3>
@@ -1094,7 +1122,7 @@
 
         <!-- LÍNEA YARA (LATTAFA) -->
         <article class="card" data-category="women" data-review="https://files.catbox.moe/fw1nb8.mp4">
-            <img src="https://i.postimg.cc/90XtSd4T/yara-lattafa.jpg" alt="Lattafa Yara" loading="lazy">
+            <img src="https://i.postimg.cc/90XtSd4T/yara-lattafa.jpg" alt="Lattafa Yara" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Dulce · Tropical · Atalcado</p>
                 <h3>Lattafa Yara</h3>
@@ -1107,7 +1135,7 @@
         </article>
 
         <article class="card" data-category="women" data-review="https://files.catbox.moe/9807kf.mp4">
-            <img src="https://i.postimg.cc/9fV4JWww/Yara-yara.jpg" alt="Yara Tous" loading="lazy">
+            <img src="https://i.postimg.cc/9fV4JWww/Yara-yara.jpg" alt="Yara Tous" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Tropical · Afrutado · Dulce</p>
                 <h3>Yara Tous</h3>
@@ -1120,7 +1148,7 @@
         </article>
 
         <article class="card" data-category="women" data-review="https://files.catbox.moe/cn5h20.mp4">
-            <img src="https://i.postimg.cc/jSpzXkqn/yara-elixir.jpg" alt="Yara Elixir Lattafa" loading="lazy">
+            <img src="https://i.postimg.cc/jSpzXkqn/yara-elixir.jpg" alt="Yara Elixir Lattafa" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Avainillado · Caramelo · Dulce</p>
                 <h3>Yara Elixir Lattafa</h3>
@@ -1134,7 +1162,7 @@
 
         <!-- LÍNEA HAWAS MUJER (RASASI) -->
         <article class="card" data-category="women" data-review="https://files.catbox.moe/zk6zq0.mp4">
-            <img src="https://i.postimg.cc/jjj9QmLG/hawas-pink.jpg" alt="Hawas Pink Rasasi" loading="lazy">
+            <img src="https://i.postimg.cc/jjj9QmLG/hawas-pink.jpg" alt="Hawas Pink Rasasi" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Dulce · Floral Blanco · Avainillado</p>
                 <h3>Hawas Pink Rasasi</h3>
@@ -1147,7 +1175,7 @@
         </article>
 
         <article class="card" data-category="women" data-review="https://files.catbox.moe/82tk4n.mp4">
-            <img src="https://i.postimg.cc/4xDz5F4V/hawas-diva.jpg" alt="Hawas Diva Rasasi" loading="lazy">
+            <img src="https://i.postimg.cc/4xDz5F4V/hawas-diva.jpg" alt="Hawas Diva Rasasi" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Afrutado · Avainillado · Dulce</p>
                 <h3>Hawas Diva Rasasi</h3>
@@ -1165,7 +1193,7 @@
         <!-- ============================================== -->
 
         <article class="card card-agotado" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/WbMtmDM4/veneno.jpg" alt="Veneno French Avenue" loading="lazy">
+            <img src="https://i.postimg.cc/WbMtmDM4/veneno.jpg" alt="Veneno French Avenue" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Ahumado · Afrutado · Tabaco</p>
                 <h3 class="agotado-title">Veneno French Avenue (AGOTADO)</h3>
@@ -1178,7 +1206,7 @@
         </article>
 
         <article class="card card-agotado" data-category="men" data-review="https://files.catbox.moe/jgt00c.mp4">
-            <img src="https://i.postimg.cc/kG7cqX8L/sublime-copia.jpg" alt="Bade'e Al Oud Sublime" loading="lazy">
+            <img src="https://i.postimg.cc/kG7cqX8L/sublime-copia.jpg" alt="Bade'e Al Oud Sublime" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Afrutado · Tropical · Rosas</p>
                 <h3 class="agotado-title">Bade'e Al Oud Sublime (AGOTADO)</h3>
@@ -1191,7 +1219,7 @@
         </article>
 
         <article class="card card-agotado" data-category="men" data-review="https://files.catbox.moe/l6u7g7.mp4">
-            <img src="https://i.postimg.cc/tJXn6h5W/rome-extradosde.jpg" alt="Rome Extradose Bharara" loading="lazy">
+            <img src="https://i.postimg.cc/tJXn6h5W/rome-extradosde.jpg" alt="Rome Extradose Bharara" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Lavanda · Amaderado · Cálido Especiado</p>
                 <h3 class="agotado-title">Rome Extradose Bharara (AGOTADO)</h3>
@@ -1204,7 +1232,7 @@
         </article>
 
         <article class="card card-agotado" data-category="men" data-review="https://files.catbox.moe/kcyug6.mp4">
-            <img src="https://i.postimg.cc/VkTbFdYC/king.jpg" alt="Bharara King" loading="lazy">
+            <img src="https://i.postimg.cc/VkTbFdYC/king.jpg" alt="Bharara King" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Cítrico · Afrutado · Dulce</p>
                 <h3 class="agotado-title">Bharara King (AGOTADO)</h3>
@@ -1217,7 +1245,7 @@
         </article>
 
         <article class="card card-agotado" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/YCRZFMq2/hawas-fire.jpg" alt="Hawas Fire Rasasi" loading="lazy">
+            <img src="https://i.postimg.cc/YCRZFMq2/hawas-fire.jpg" alt="Hawas Fire Rasasi" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Ámbar · Aromático · Mineral</p>
                 <h3 class="agotado-title">Hawas Fire Rasasi (AGOTADO)</h3>
@@ -1230,7 +1258,7 @@
         </article>
 
         <article class="card card-agotado" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/3xp3PRXm/dukhan.jpg" alt="Khamrah Dukhan Lattafa" loading="lazy">
+            <img src="https://i.postimg.cc/3xp3PRXm/dukhan.jpg" alt="Khamrah Dukhan Lattafa" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Ámbar · Cálido Especiado · Tabaco</p>
                 <h3 class="agotado-title">Khamrah Dukhan Lattafa (AGOTADO)</h3>
@@ -1243,7 +1271,7 @@
         </article>
 
         <article class="card card-agotado" data-category="men" data-review="https://files.catbox.moe/xwpi1h.mp4">
-            <img src="https://i.postimg.cc/V6PCfy0H/atlantis.jpg" alt="Atlantis Extrait French Avenue" loading="lazy">
+            <img src="https://i.postimg.cc/V6PCfy0H/atlantis.jpg" alt="Atlantis Extrait French Avenue" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Ozónico · Acuático · Coco</p>
                 <h3 class="agotado-title">Atlantis Extrait French Avenue (AGOTADO)</h3>
@@ -1256,7 +1284,7 @@
         </article>
 
         <article class="card card-agotado" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/D0zL57Dh/odyssey-mandarin-sky.jpg" alt="Odyssey Mandarin Sky Elixir" loading="lazy">
+            <img src="https://i.postimg.cc/D0zL57Dh/odyssey-mandarin-sky.jpg" alt="Odyssey Mandarin Sky Elixir" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Cítrico · Dulce · Ambarado</p>
                 <h3 class="agotado-title">Odyssey Mandarin Sky Elixir (AGOTADO)</h3>
@@ -1268,10 +1296,8 @@
             </div>
         </article>
 
-        
-
         <article class="card card-agotado" data-category="women" data-review="">
-            <img src="https://i.postimg.cc/XqqrSFHv/nebras.jpg" alt="Nebras Lattafa" loading="lazy">
+            <img src="https://i.postimg.cc/XqqrSFHv/nebras.jpg" alt="Nebras Lattafa" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Avainillado · Dulce · Cacao</p>
                 <h3 class="agotado-title">Nebras Lattafa (AGOTADO)</h3>
@@ -1284,7 +1310,7 @@
         </article>
 
         <article class="card card-agotado" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/wMJyw32g/club-de-nuit-urban.jpg" alt="Urban Man Elixir" loading="lazy">
+            <img src="https://i.postimg.cc/wMJyw32g/club-de-nuit-urban.jpg" alt="Urban Man Elixir" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Especiado · Amaderado · Cítrico</p>
                 <h3 class="agotado-title">Urban Man Elixir (AGOTADO)</h3>
@@ -1297,7 +1323,7 @@
         </article>
         
         <article class="card card-agotado" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/15fDq5wj/Rome-Pour-Homme.jpg" alt="Rome Pour Homme" loading="lazy">
+            <img src="https://i.postimg.cc/15fDq5wj/Rome-Pour-Homme.jpg" alt="Rome Pour Homme" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Aromático · Amaderado · Fresco</p>
                 <h3 class="agotado-title">Rome Pour Homme (AGOTADO)</h3>
@@ -1310,7 +1336,7 @@
         </article>
 
         <article class="card card-agotado" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/CK2sdjtD/sfsefsef-jpeg-553dd2c3-2K.jpg" alt="Rome Pour Homme Intense" loading="lazy">
+            <img src="https://i.postimg.cc/CK2sdjtD/sfsefsef-jpeg-553dd2c3-2K.jpg" alt="Rome Pour Homme Intense" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Amaderado · Ámbar · Avainillado</p>
                 <h3 class="agotado-title">Rome Pour Homme Intense (AGOTADO)</h3>
@@ -1323,7 +1349,7 @@
         </article>
 
         <article class="card card-agotado" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/FRfT6m4j/Whats-App-Image-2026-10-15-at-2-27-40-2K-20261015145336.jpg" alt="Supremacy Collector's Edition" loading="lazy">
+            <img src="https://i.postimg.cc/FRfT6m4j/Whats-App-Image-2026-10-15-at-2-27-40-2K-20261015145336.jpg" alt="Supremacy Collector's Edition" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Afrutado · Cítrico · Ámbar</p>
                 <h3 class="agotado-title">Supremacy Collector's (AGOTADO)</h3>
@@ -1336,7 +1362,7 @@
         </article>
 
         <article class="card card-agotado" data-category="men" data-review="https://files.catbox.moe/gtrf14.mp4">
-            <img src="https://i.postimg.cc/FsPd9hwJ/salvo.jpg" alt="Salvo Maison Alhambra" loading="lazy">
+            <img src="https://i.postimg.cc/FsPd9hwJ/salvo.jpg" alt="Salvo Maison Alhambra" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Cítrico · Fresco · Especiado</p>
                 <h3 class="agotado-title">Salvo Maison Alhambra (AGOTADO)</h3>
@@ -1349,7 +1375,7 @@
         </article>
         
         <article class="card card-agotado" data-category="men" data-review="">
-            <img src="https://i.postimg.cc/TwBfN9Nw/nitro-intense-copia-jpg-2K-20261011222813.jpg" alt="Nitro Intense" loading="lazy">
+            <img src="https://i.postimg.cc/TwBfN9Nw/nitro-intense-copia-jpg-2K-20261011222813.jpg" alt="Nitro Intense" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Afrutado · Dulce · Amaderado</p>
                 <h3 class="agotado-title">Nitro Intense (AGOTADO)</h3>
@@ -1380,7 +1406,38 @@
 
     <script>
         /* =========================================================================
-1. MOTOR DE RENDERIZADO 3D (Anti-bug, Suave y Elegante Estilo Apple)
+           0. PROTECCIÓN Y RECUPERACIÓN AUTOMÁTICA DE IMÁGENES
+           ========================================================================= */
+        document.querySelectorAll('.card img, .hero-perfume').forEach(img => {
+            img.setAttribute('referrerpolicy', 'no-referrer');
+            let retryStep = 0;
+            const originalSrc = img.getAttribute('src');
+
+            img.addEventListener('error', function () {
+                if (retryStep === 0 && originalSrc.endsWith('.jpg')) {
+                    retryStep = 1;
+                    this.src = originalSrc.replace(/\.jpg$/i, '.png');
+                    return;
+                }
+                if (retryStep === 1) {
+                    retryStep = 2;
+                    this.src = originalSrc.replace(/\.(jpg|png)$/i, '.webp');
+                    return;
+                }
+                console.warn('Imagen no disponible en el servidor:', originalSrc);
+                if (this.classList.contains('hero-perfume')) {
+                    this.style.display = 'none';
+                    return;
+                }
+                const fallback = document.createElement('div');
+                fallback.className = 'img-fallback-box';
+                fallback.innerHTML = `<span>${this.alt || 'Perfume'}</span><small>Imagen en actualización</small>`;
+                this.replaceWith(fallback);
+            });
+        });
+
+        /* =========================================================================
+           1. MOTOR DE RENDERIZADO 3D (Anti-bug, Suave y Elegante Estilo Apple)
            ========================================================================= */
         const wrapper = document.getElementById('marqueeWrapper');
         const track1 = document.getElementById('track1');
@@ -1471,7 +1528,7 @@
         }
 
         /* =========================================================================
-2. SCROLL REVEAL Y LÓGICA DE FILTRADO PARA EL CATÁLOGO
+           2. SCROLL REVEAL Y LÓGICA DE FILTRADO PARA EL CATÁLOGO
            ========================================================================= */
         const observerOptions = {
             root: null,
@@ -1519,10 +1576,9 @@
         }
 
         /* =========================================================================
-3. VENTANA FLOTANTE (Videos .MP4 / YouTube) + RESPALDO EN TIKTOK
+           3. VENTANA FLOTANTE (Videos .MP4 / YouTube) + RESPALDO EN TIKTOK
            ========================================================================= */
         function parseMediaSource(url) {
-            // 1. Enlace directo de archivo .mp4 / .webm / .mov / .m4v
             if (/\.(mp4|webm|ogg|mov|m4v)(\?.*)?$/i.test(url)) {
                 return {
                     type: 'video',
@@ -1531,7 +1587,6 @@
                 };
             }
 
-            // 2. YouTube Shorts
             const ytShortsMatch = url.match(/youtube\.com\/shorts\/([a-zA-Z0-9_-]{11})/i);
             if (ytShortsMatch) {
                 return {
@@ -1541,7 +1596,6 @@
                 };
             }
 
-            // 3. YouTube horizontal
             const ytMatch = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/i);
             if (ytMatch) {
                 return {
@@ -1634,7 +1688,6 @@
             const perfumeName = titleEl.textContent.replace(/\(AGOTADO\)/gi, '').trim();
             const customLink = (card.getAttribute('data-review') || '').trim();
 
-            // Si el perfume no tiene link en data-review="", no crea el botón de reseña
             if (!customLink) return;
 
             const reviewBtn = document.createElement('a');
@@ -1645,7 +1698,6 @@
             const parsedMedia = parseMediaSource(customLink);
 
             if (parsedMedia) {
-                // Video .mp4 o YouTube: abre flotando dentro de la misma página
                 reviewBtn.href = customLink;
                 reviewBtn.addEventListener('click', function (e) {
                     e.preventDefault();
