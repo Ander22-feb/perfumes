@@ -27,7 +27,7 @@
             --page-max-width: 1440px;
         }
 
-- { box-sizing: border-box; margin: 0; padding: 0; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
 
         body {
             font-family: var(--font-sf-pro);
@@ -39,7 +39,7 @@
         }
 
         /* =========================================================
-1. BLOQUE HERO (Cabecera Esmeralda Profunda)
+           1. BLOQUE HERO (Cabecera Esmeralda Profunda)
            ========================================================= */
         header {
             background: linear-gradient(135deg, #061a13 0%, #09261c 100%);
@@ -162,7 +162,7 @@
         }
 
         /* =========================================================
-2. NAVEGACIÓN Y FILTROS STICKY
+           2. NAVEGACIÓN Y FILTROS STICKY
            ========================================================= */
         .filter-container {
             display: flex;
@@ -205,7 +205,7 @@
         }
 
         /* =========================================================
-3. GRID Y TARJETAS DE PRODUCTO
+           3. GRID Y TARJETAS DE PRODUCTO
            ========================================================= */
         .grid {
             display: grid;
@@ -365,7 +365,7 @@
         }
 
         /* =========================================================
-4. VENTANA FLOTANTE DE RESEÑA (CATBOX .MP4 EN LA MISMA PÁGINA)
+           4. VENTANA FLOTANTE DE RESEÑA (CATBOX .MP4 EN LA MISMA PÁGINA)
            ========================================================= */
         .review-modal {
             position: fixed;
@@ -485,7 +485,7 @@
         }
 
         /* =========================================================
-5. KEYFRAMES Y RESPONSIVE
+           5. KEYFRAMES Y RESPONSIVE
            ========================================================= */
         @keyframes galleryEntrance {
             from { opacity: 0; transform: translate(-50%, -30%) scale(0.9); }
@@ -650,8 +650,6 @@
         <!-- ============================================== -->
 
         <!-- LATTAFA -->
-        
-
         <article class="card" data-category="men" data-review="">
             <img src="https://i.postimg.cc/vZcRrLnj/confesion.jpg" alt="His Confession Lattafa" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
@@ -693,6 +691,19 @@
 
 
         <!-- AROMATIX X FRENCH AVENUE & FRENCH AVENUE -->
+        <article class="card" data-category="men" data-review="">
+            <img src="https://i.postimg.cc/GhF4SntQ/X-Xandal-Aromatix.jpg" alt="X Xandal Aromatix X French Avenue" loading="eager" decoding="async" referrerpolicy="no-referrer">
+            <div class="card-content">
+                <p class="notes">Avainillado · Pachulí · Amaderado</p>
+                <h3>X Xandal Aromatix X French Avenue</h3>
+                <p class="desc">Una tentación gourmand y opulenta que fusiona vainilla intensa, ron añejo y trufa de chocolate sobre un fondo cálido de caramelo, pachulí y oud.</p>
+                <div class="action-stack">
+                    <span class="price">S/ 179</span>
+                    <a href="https://wa.me/51991256761?text=Hola,%20me%20interesa%20el%20perfume%20X Xandal%20Dates%20Aromatix%20X%20French%20Avenue%20de%20S/%20179" target="_blank" class="btn">Comprar</a>
+                </div>
+            </div>
+        </article>
+
         <article class="card" data-category="men" data-review="https://files.catbox.moe/34fld2.mp4">
             <img src="https://i.postimg.cc/k5gFFKVv/aromatix.jpg" alt="Magnetiq Aromatix X French Avenue" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
@@ -706,7 +717,18 @@
             </div>
         </article>
 
-        
+        <article class="card" data-category="men" data-review="">
+            <img src="https://i.postimg.cc/CKpjtssM/Amber-Empire-French.jpg" alt="Amber Empire French Avenue" loading="eager" decoding="async" referrerpolicy="no-referrer">
+            <div class="card-content">
+                <p class="notes">Ámbar · Avainillado · Cálido Especiado</p>
+                <h3>Amber Empire French Avenue</h3>
+                <p class="desc">Elegancia oriental opulenta y envolvente que combina ámbar cálido, vainilla y notas licorosas sobre un fondo amaderado de sándalo y haba tonka.</p>
+                <div class="action-stack">
+                    <span class="price">S/ 175</span>
+                    <a href="https://wa.me/51991256761?text=Hola,%20me%20interesa%20el%20perfume%20Amber%20Empire%20French%20Avenue%20de%20S/%20175" target="_blank" class="btn">Comprar</a>
+                </div>
+            </div>
+        </article>
 
         <article class="card" data-category="men" data-review="">
             <img src="https://i.postimg.cc/3xYNtKBf/vulcan.jpg" alt="Vulcan Feu French Avenue" loading="eager" decoding="async" referrerpolicy="no-referrer">
@@ -1447,7 +1469,7 @@
 
     <script>
         /* =========================================================================
-0. PROTECCIÓN Y RECUPERACIÓN AUTOMÁTICA DE IMÁGENES
+           0. PROTECCIÓN Y RECUPERACIÓN AUTOMÁTICA DE IMÁGENES
            ========================================================================= */
         document.querySelectorAll('.card img, .hero-perfume').forEach(img => {
             img.setAttribute('referrerpolicy', 'no-referrer');
@@ -1478,7 +1500,7 @@
         });
 
         /* =========================================================================
-1. MOTOR DE RENDERIZADO 3D (Anti-bug, Suave y Elegante Estilo Apple)
+           1. MOTOR DE RENDERIZADO 3D (Anti-bug, Suave y Elegante Estilo Apple)
            ========================================================================= */
         const wrapper = document.getElementById('marqueeWrapper');
         const track1 = document.getElementById('track1');
@@ -1569,7 +1591,7 @@
         }
 
         /* =========================================================================
-2. SCROLL REVEAL Y LÓGICA DE FILTRADO PARA EL CATÁLOGO
+           2. SCROLL REVEAL Y LÓGICA DE FILTRADO PARA EL CATÁLOGO
            ========================================================================= */
         const observerOptions = {
             root: null,
@@ -1617,7 +1639,7 @@
         }
 
         /* =========================================================================
-3. VENTANA FLOTANTE (Videos .MP4 / YouTube) + RESPALDO EN TIKTOK
+           3. VENTANA FLOTANTE (Videos .MP4 / YouTube) + RESPALDO EN TIKTOK
            ========================================================================= */
         function parseMediaSource(url) {
             if (/\.(mp4|webm|ogg|mov|m4v)(\?.*)?$/i.test(url)) {
