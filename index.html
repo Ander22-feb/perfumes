@@ -27,7 +27,7 @@
             --page-max-width: 1440px;
         }
 
-        * { box-sizing: border-box; margin: 0; padding: 0; }
+- { box-sizing: border-box; margin: 0; padding: 0; }
 
         body {
             font-family: var(--font-sf-pro);
@@ -39,7 +39,7 @@
         }
 
         /* =========================================================
-           1. BLOQUE HERO (Cabecera Esmeralda Profunda)
+1. BLOQUE HERO (Cabecera Esmeralda Profunda)
            ========================================================= */
         header {
             background: linear-gradient(135deg, #061a13 0%, #09261c 100%);
@@ -162,7 +162,7 @@
         }
 
         /* =========================================================
-           2. NAVEGACIÓN Y FILTROS STICKY
+2. NAVEGACIÓN Y FILTROS STICKY
            ========================================================= */
         .filter-container {
             display: flex;
@@ -205,7 +205,7 @@
         }
 
         /* =========================================================
-           3. GRID Y TARJETAS DE PRODUCTO
+3. GRID Y TARJETAS DE PRODUCTO
            ========================================================= */
         .grid {
             display: grid;
@@ -365,7 +365,7 @@
         }
 
         /* =========================================================
-           4. VENTANA FLOTANTE DE RESEÑA (CATBOX .MP4 EN LA MISMA PÁGINA)
+4. VENTANA FLOTANTE DE RESEÑA (CATBOX .MP4 EN LA MISMA PÁGINA)
            ========================================================= */
         .review-modal {
             position: fixed;
@@ -485,7 +485,7 @@
         }
 
         /* =========================================================
-           5. KEYFRAMES Y RESPONSIVE
+5. KEYFRAMES Y RESPONSIVE
            ========================================================= */
         @keyframes galleryEntrance {
             from { opacity: 0; transform: translate(-50%, -30%) scale(0.9); }
@@ -717,19 +717,6 @@
                 <div class="action-stack">
                     <span class="price">S/ 165</span>
                     <a href="https://wa.me/51991256761?text=Hola,%20me%20interesa%20el%20perfume%20Vulcan%20Feu%20French%20Avenue%20de%20S/%20165" target="_blank" class="btn">Comprar</a>
-                </div>
-            </div>
-        </article>
-
-        <article class="card" data-category="men" data-review="https://pomf2.lain.la/f/bxcu3rfc.mp4">
-            <img src="https://i.postimg.cc/J42c6BRV/liquid-brun.jpg" alt="Liquid Brun" loading="eager" decoding="async" referrerpolicy="no-referrer">
-            <div class="card-content">
-                <p class="notes">Vainilla · Ámbar · Amaderado</p>
-                <h3>Liquid Brun</h3>
-                <p class="desc">Pura elegancia cálida con vainilla premium y ámbar.</p>
-                <div class="action-stack">
-                    <span class="price">S/ 160</span>
-                    <a href="https://wa.me/51991256761?text=Hola,%20me%20interesa%20el%20perfume%20Liquid%20Brun%20de%20S/%20160" target="_blank" class="btn">Comprar</a>
                 </div>
             </div>
         </article>
@@ -1133,6 +1120,19 @@
         <!-- SECCIÓN AGOTADOS (AL FINAL DE TODO)            -->
         <!-- ============================================== -->
 
+        <article class="card card-agotado" data-category="men" data-review="https://pomf2.lain.la/f/bxcu3rfc.mp4">
+            <img src="https://i.postimg.cc/J42c6BRV/liquid-brun.jpg" alt="Liquid Brun" loading="eager" decoding="async" referrerpolicy="no-referrer">
+            <div class="card-content">
+                <p class="notes">Vainilla · Ámbar · Amaderado</p>
+                <h3 class="agotado-title">Liquid Brun (AGOTADO)</h3>
+                <p class="desc">Pura elegancia cálida con vainilla premium y ámbar.</p>
+                <div class="action-stack">
+                    <span class="price">S/ 160</span>
+                    <a class="btn btn-agotado">AGOTADO</a>
+                </div>
+            </div>
+        </article>
+
         <article class="card card-agotado" data-category="men" data-review="">
             <img src="https://i.postimg.cc/WbMtmDM4/veneno.jpg" alt="Veneno French Avenue" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
@@ -1322,15 +1322,15 @@
             </div>
         </article>
 
-        <article class="card" data-category="men" data-review="">
+        <article class="card card-agotado" data-category="men" data-review="">
             <img src="https://i.postimg.cc/25pdmRqg/odyssey-aqua.jpg" alt="Odyssey Aqua" loading="eager" decoding="async" referrerpolicy="no-referrer">
             <div class="card-content">
                 <p class="notes">Acuático · Cítrico · Fresco</p>
-                <h3>Odyssey Aqua</h3>
+                <h3 class="agotado-title">Odyssey Aqua (AGOTADO)</h3>
                 <p class="desc">Una brisa marina refrescante y dinámica.</p>
                 <div class="action-stack">
                     <span class="price">S/ 140</span>
-                    <a href="https://wa.me/51991256761?text=Hola,%20me%20interesa%20el%20perfume%20Odyssey%20Aqua%20de%20S/%20140" target="_blank" class="btn">Comprar</a>
+                    <a class="btn btn-agotado">AGOTADO</a>
                 </div>
             </div>
         </article>
@@ -1447,7 +1447,7 @@
 
     <script>
         /* =========================================================================
-           0. PROTECCIÓN Y RECUPERACIÓN AUTOMÁTICA DE IMÁGENES
+0. PROTECCIÓN Y RECUPERACIÓN AUTOMÁTICA DE IMÁGENES
            ========================================================================= */
         document.querySelectorAll('.card img, .hero-perfume').forEach(img => {
             img.setAttribute('referrerpolicy', 'no-referrer');
@@ -1478,7 +1478,7 @@
         });
 
         /* =========================================================================
-           1. MOTOR DE RENDERIZADO 3D (Anti-bug, Suave y Elegante Estilo Apple)
+1. MOTOR DE RENDERIZADO 3D (Anti-bug, Suave y Elegante Estilo Apple)
            ========================================================================= */
         const wrapper = document.getElementById('marqueeWrapper');
         const track1 = document.getElementById('track1');
@@ -1569,7 +1569,7 @@
         }
 
         /* =========================================================================
-           2. SCROLL REVEAL Y LÓGICA DE FILTRADO PARA EL CATÁLOGO
+2. SCROLL REVEAL Y LÓGICA DE FILTRADO PARA EL CATÁLOGO
            ========================================================================= */
         const observerOptions = {
             root: null,
@@ -1617,7 +1617,7 @@
         }
 
         /* =========================================================================
-           3. VENTANA FLOTANTE (Videos .MP4 / YouTube) + RESPALDO EN TIKTOK
+3. VENTANA FLOTANTE (Videos .MP4 / YouTube) + RESPALDO EN TIKTOK
            ========================================================================= */
         function parseMediaSource(url) {
             if (/\.(mp4|webm|ogg|mov|m4v)(\?.*)?$/i.test(url)) {
