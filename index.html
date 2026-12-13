@@ -27,7 +27,7 @@
             --page-max-width: 1440px;
         }
 
-        * { box-sizing: border-box; margin: 0; padding: 0; }
+- { box-sizing: border-box; margin: 0; padding: 0; }
 
         body {
             font-family: var(--font-sf-pro);
@@ -39,7 +39,7 @@
         }
 
         /* =========================================================
-           1. BLOQUE HERO (Cabecera Esmeralda Profunda)
+1. BLOQUE HERO (Cabecera Esmeralda Profunda)
            ========================================================= */
         header {
             background: linear-gradient(135deg, #061a13 0%, #09261c 100%);
@@ -162,7 +162,7 @@
         }
 
         /* =========================================================
-           2. NAVEGACIÓN Y FILTROS STICKY
+2. NAVEGACIÓN Y FILTROS STICKY
            ========================================================= */
         .filter-container {
             display: flex;
@@ -205,7 +205,7 @@
         }
 
         /* =========================================================
-           3. GRID Y TARJETAS DE PRODUCTO
+3. GRID Y TARJETAS DE PRODUCTO
            ========================================================= */
         .grid {
             display: grid;
@@ -365,7 +365,7 @@
         }
 
         /* =========================================================
-           4. VENTANA FLOTANTE DE RESEÑA (CATBOX .MP4 EN LA MISMA PÁGINA)
+4. VENTANA FLOTANTE DE RESEÑA (CATBOX .MP4 EN LA MISMA PÁGINA)
            ========================================================= */
         .review-modal {
             position: fixed;
@@ -485,7 +485,7 @@
         }
 
         /* =========================================================
-           5. KEYFRAMES Y RESPONSIVE
+5. KEYFRAMES Y RESPONSIVE
            ========================================================= */
         @keyframes galleryEntrance {
             from { opacity: 0; transform: translate(-50%, -30%) scale(0.9); }
@@ -786,19 +786,6 @@
                 </div>
             </div>
         </article>
-
-        <article class="card" data-category="men" data-review="https://files.catbox.moe/o53j8v.mp4">
-            <img src="https://i.postimg.cc/K8GkDph9/Perfume-bottle-and-packaging-box-2K-20261011200924.jpg" alt="Haramain Amber Oud Gold Edition" loading="eager" decoding="async" referrerpolicy="no-referrer">
-            <div class="card-content">
-                <p class="notes">Dulce · Afrutado · Ozónico</p>
-                <h3>Amber Oud Gold Edition</h3>
-                <p class="desc">Una estela dorada, dulce y frutal que destila puro lujo.</p>
-                <div class="action-stack">
-                    <span class="price">S/ 199</span>
-                    <a href="https://wa.me/51991256761?text=Hola,%20me%20interesa%20el%20perfume%20Amber%20Oud%20Gold%20Edition%20de%20S/%20199" target="_blank" class="btn">Comprar</a>
-                </div>
-            </div>
-        </article>
         
 
         <article class="card" data-category="men" data-review="https://pomf2.lain.la/f/d0c6o545.mp4">
@@ -843,6 +830,33 @@
         <!-- ============================================== -->
         <!-- 3. LÍNEAS CON DIFERENTES PRESENTACIONES        -->
         <!-- ============================================== -->
+
+        <!-- LÍNEA AMBER OUD (AL HARAMAIN) -->
+        <article class="card" data-category="men" data-review="https://files.catbox.moe/o53j8v.mp4">
+            <img src="https://i.postimg.cc/K8GkDph9/Perfume-bottle-and-packaging-box-2K-20261011200924.jpg" alt="Haramain Amber Oud Gold Edition" loading="eager" decoding="async" referrerpolicy="no-referrer">
+            <div class="card-content">
+                <p class="notes">Dulce · Afrutado · Ozónico</p>
+                <h3>Amber Oud Gold Edition</h3>
+                <p class="desc">Una estela dorada, dulce y frutal que destila puro lujo.</p>
+                <div class="action-stack">
+                    <span class="price">S/ 199</span>
+                    <a href="https://wa.me/51991256761?text=Hola,%20me%20interesa%20el%20perfume%20Amber%20Oud%20Gold%20Edition%20de%20S/%20199" target="_blank" class="btn">Comprar</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="card" data-category="men" data-review="">
+            <img src="https://i.postimg.cc/JhdGYwVL/amber-oud-dubai.jpg" alt="Amber Oud Aqua Dubai Al Haramain" loading="eager" decoding="async" referrerpolicy="no-referrer">
+            <div class="card-content">
+                <p class="notes">Cítrico · Verde · Almizclado</p>
+                <h3>Amber Oud Aqua Dubai Al Haramain</h3>
+                <p class="desc">Frescura cítrica y verde vibrante con matices aromáticos, un toque fresco especiado y sutiles notas afrutadas sobre un fondo limpio, almizclado y ligeramente atalcado.</p>
+                <div class="action-stack">
+                    <span class="price">S/ 199</span>
+                    <a href="https://wa.me/51991256761?text=Hola,%20me%20interesa%20el%20perfume%20Amber%20Oud%20Aqua%20Dubai%20Al%20Haramain%20de%20S/%20199" target="_blank" class="btn">Comprar</a>
+                </div>
+            </div>
+        </article>
 
         <!-- LÍNEA 9PM / 9AM (AFNAN) -->
         <article class="card" data-category="men" data-review="https://files.catbox.moe/18pe8u.mp4">
@@ -1472,7 +1486,7 @@
 
     <script>
         /* =========================================================================
-           0. PROTECCIÓN Y RECUPERACIÓN AUTOMÁTICA DE IMÁGENES
+0. PROTECCIÓN Y RECUPERACIÓN AUTOMÁTICA DE IMÁGENES
            ========================================================================= */
         document.querySelectorAll('.card img, .hero-perfume').forEach(img => {
             img.setAttribute('referrerpolicy', 'no-referrer');
@@ -1503,7 +1517,7 @@
         });
 
         /* =========================================================================
-           1. MOTOR DE RENDERIZADO 3D (Anti-bug, Suave y Elegante Estilo Apple)
+1. MOTOR DE RENDERIZADO 3D (Anti-bug, Suave y Elegante Estilo Apple)
            ========================================================================= */
         const wrapper = document.getElementById('marqueeWrapper');
         const track1 = document.getElementById('track1');
@@ -1594,7 +1608,7 @@
         }
 
         /* =========================================================================
-           2. SCROLL REVEAL Y LÓGICA DE FILTRADO PARA EL CATÁLOGO
+2. SCROLL REVEAL Y LÓGICA DE FILTRADO PARA EL CATÁLOGO
            ========================================================================= */
         const observerOptions = {
             root: null,
@@ -1642,7 +1656,7 @@
         }
 
         /* =========================================================================
-           3. VENTANA FLOTANTE (Videos .MP4 / YouTube) + RESPALDO EN TIKTOK
+3. VENTANA FLOTANTE (Videos .MP4 / YouTube) + RESPALDO EN TIKTOK
            ========================================================================= */
         function parseMediaSource(url) {
             if (/\.(mp4|webm|ogg|mov|m4v)(\?.*)?$/i.test(url)) {
